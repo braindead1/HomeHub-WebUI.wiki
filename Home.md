@@ -1,1 +1,1 @@
-HomeHub is an alternative frontend for HomeMatic. It's main focus is to give an overview of the used components and to give the possibility to quickly use components like shutters and heating.
+HomeHub ist ein alternatives Frontend für HomeMatic. Der Hauptfokus liegt darauf, eine Übersicht über die vorhandenen HomeMatic Komponenten zu geben und die Möglichkeit zu bieten, Komponenten wie Jalousien und Heizung schnell zu bedienen.
