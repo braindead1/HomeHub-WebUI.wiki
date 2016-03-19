@@ -178,3 +178,5 @@ Jede Komponente hat bis zu vier Merkmale:
 * **icon**: Der Name des Icons, das vor dem Namen der Komponente angezeigt wird. Alle verfügbaren Icons befinden sich im Ordner assets/icons.
 * **display_name**: Der Name, mit dem die Komponente tatsächlich angezeigt werden soll.
 * **append_divider**: Damit die Komponenten übersichtlicher werden, ist es möglich etwas Abstand unter einer Komponente zu erzeugen.
+
+Wenn in der Datei app/Config/categories.json eine Kategorie definiert wird, die normalerweise über das Mapping definiert wird, dann werden zunächst die manuell definierten Komponenten angezeigt in der Reihenfolge in der sie in der Datei app/Config/categories.json definiert wurden. Anschließend werden die restlichen Komponenten der automatischen Zuordnung in alphabetischer Reihenfolge angezeigt
