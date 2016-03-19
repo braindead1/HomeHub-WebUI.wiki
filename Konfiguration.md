@@ -34,7 +34,15 @@ Um das oben beschriebene Menü zu erzeugen, muss folgendes in die Datei app/Conf
         {
           "name": "Erdgeschoss",
           "icon": "control_building_modern_s_okg_eg.png",
-          "subcategories": ["Badezimmer", "Esszimmer", "Küche", "Wohnzimmer"]
+          "subcategories": [
+            "Badezimmer",
+            "Esszimmer", 
+            {
+              "name": "Küche",
+              "display_name": "Küche EG"
+            },
+            "Wohnzimmer"
+          ]
         },
         {
           "name": "Obergeschoss",
@@ -75,7 +83,7 @@ Jede Kategorie hat bis zu vier Merkmale:
 
 * **name**: Der Name der Kategorie wird zum einen im Menü genutzt und zum anderen um die Komponenten zu kategorisieren.
 * **icon**: Der Name des Icons, das vor dem Namen im Menü angezeigt wird. Alle verfügbaren Icons befinden sich im Ordner assets/icons.
-* **subcategories**: Die Namen der Unterkategorien. Im oben genannten Beispiel sind das die Namen der Räume.
+* **subcategories**: Die Namen der Unterkategorien. Im oben genannten Beispiel sind das die Namen der Räume. Bei Unterkategorien ist es möglich einen Display Namen zu vergeben. 
 * **append_divider**: Damit das Menü übersichtlicher wird, ist es möglich etwas Abstand unter einem Menüeintrag zu erzeugen.
 
 ***
@@ -163,7 +171,7 @@ In der Datei app/Config/categories.json wurde unter anderem das Erdgeschoss mit 
       }
     }
 
-Jede Kategorie hat bis zu vier Merkmale:
+Jede Komponente hat bis zu vier Merkmale:
 
 * **component**: Soll anstatt einer HomeMatic Komponente eine Custom Komponente angezeigt werden, muss hier der Name der Custom Komponente eingetragen werden.
 * **name**: Der Name der Komponente, der der Kategorie zugeordnet werden soll.
